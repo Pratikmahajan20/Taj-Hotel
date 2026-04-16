@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Hotels & Resorts | Taj Hotels (Recreated)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --taj-gold: #AD8B3A;
+            --taj-dark: #45443F;
+        }
+        body { font-family: 'Inter', sans-serif; color: var(--taj-dark); background-color: #FFF; overflow-x: hidden; }
+        h1, h2, h3, .nav-link { font-family: 'Cinzel', serif; text-transform: uppercase; }
+
+        /* Navbar Styling */
+        .navbar { 
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, rgba(95, 95, 95, 0) 100%); 
+            padding: 1.35vw 3.22vw;
+            transition: background 0.3s;
+        }
+        .navbar.scrolled { background: var(--taj-dark); }
+        .nav-link { color: #FFF !important; font-size: 0.75rem; letter-spacing: 0.05em; margin: 0 10px; }
+        .btn-book { background: #FFF; color: var(--taj-dark); border-radius: 0; padding: 10px 25px; font-weight: 600; font-size: 0.8rem; border: none; }
+
+        /* Hero Video Section */
+        .hero-container {
+            position: relative;
+            height: 85vh;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.2);
+        }
+        .hero-content { z-index: 1; color: #FFF; text-align: center; }
+        .hero-content h1 { font-size: 3.5rem; text-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+
+        /* Booking Bar */
+        .booking-bar {
+            background: #FFF;
+            padding: 2rem;
+            margin-top: -60px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+        .form-label-custom { font-size: 0.65rem; font-weight: 700; color: #888; letter-spacing: 1.5px; }
+        .form-control-custom { border: none; border-bottom: 1px solid #CCC; border-radius: 0; padding: 10px 0; font-size: 0.9rem; }
+        .btn-gold { background: var(--taj-gold); color: #FFF; border-radius: 0; padding: 12px; font-weight: 700; width: 100%; border: none; }
+
+        /* Content Sections */
+        .section-header { margin-bottom: 3rem; }
+        .divider { width: 40px; height: 1px; background: var(--taj-dark); display: inline-block; margin-right: 15px; vertical-align: middle; }
+        .section-title { font-size: 2rem; display: inline-block; vertical-align: middle; }
+        .card-img-wrap { overflow: hidden; height: 300px; }
+        .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .card-img-wrap:hover img { transform: scale(1.05); }
+
+        /* Footer */
+        footer { background: var(--taj-dark); color: #FFF; padding: 5rem 0 2rem; }
+        .footer-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 1.5px; display: block; margin-bottom: 1rem; color: rgba(255,255,255,0.6); }
+        .footer-link { color: #FFF; text-decoration: none; display: block; margin-bottom: 0.5rem; font-size: 0.85rem; }
+        .footer-link:hover { color: var(--taj-gold); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-lg-5">
+            <a class="navbar-brand" href="#">
+                <img src="https://www.tajhotels.com/en-in/taj-favicon.svg" height="50" alt="Taj Logo">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hotels.html">Hotels</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiences.html">Experiences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="#" class="nav-link me-3" style="font-family:'Inter'">Login / Join</a>
+                    <button class="btn btn-book">BOOK A STAY</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-container">
+        <video autoplay muted loop id="hero-video">
+            <source src="https://assets-cug1-825v2.tajhotels.com/video/wshbtaj.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fw-bold">The Hallmark of <br> Iconic Hospitality</h1>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="booking-bar">
+            <div class="row g-4 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label-custom">DESTINATION / HOTEL NAME</label>
+                    <input type="text" class="form-control form-control-custom" placeholder="Where to?">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label-custom">CHECK IN - CHECK OUT</label>
+                    <input type="text" class="form-control form-control-custom" placeholder="Select Dates">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label-custom">ROOMS & GUESTS</label>
+                    <input type="text" class="form-control form-control-custom" value="1 Room, 2 Adults">
+                </div>
+                <div class="col-md-2">
+                    <button class="btn btn-gold">CHECK AVAILABILITY</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="container my-5 py-5">
+        <div class="section-header">
+            <div class="divider"></div>
+            <h2 class="section-title">Events And <br> Conferences</h2>
+            <p class="text-muted mt-3">Taj elevates every occasion into an awe-inspiring, immersive experience to cherish forever.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card-img-wrap mb-3">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Meetings">
+                </div>
+                <h3 class="h6">Meetings & Conferences</h3>
+            </div>
+            <div class="col-md-4">
+                <div class="card-img-wrap mb-3">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Events">
+                </div>
+                <h3 class="h6">Events</h3>
+            </div>
+            <div class="col-md-4">
+                <div class="card-img-wrap mb-3">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Weddings">
+                </div>
+                <h3 class="h6">Timeless Weddings</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mb-5 py-5">
+        <div class="row align-items-center">
+            <div class="col-md-5 pe-lg-5">
+                <div class="divider"></div>
+                <h2 class="section-title">J Wellness <br> Circle</h2>
+                <p class="text-muted my-4">Welcome to a sanctuary that seamlessly blends Indian heritage healing with serene contemporary comforts for the mind, body and soul.</p>
+                <a href="#" class="btn btn-outline-dark rounded-0 px-4">EXPLORE</a>
+            </div>
+            <div class="col-md-7">
+                <div class="card-img-wrap" style="height: 450px;">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80" alt="Wellness">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-5">
+                    <span class="footer-label">SUBSCRIBE FOR LATEST UPDATES</span>
+                    <input type="email" class="form-control bg-transparent border-0 border-bottom rounded-0 text-white mb-3" placeholder="Enter email address">
+                    <button class="btn btn-gold w-auto px-5">SUBSCRIBE</button>
+                    
+                    <div class="mt-5">
+                        <span class="footer-label">FOR BOOKINGS CONTACT</span>
+                        <a href="tel:1-800-111-825" class="footer-link">1-800-111-825</a>
+                        <a href="mailto:reservations@ihcltata.com" class="footer-link">reservations@ihcltata.com</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-5">
+                    <span class="footer-label">QUICK LINKS</span>
+                    <div class="row">
+                        <div class="col-6">
+                            <a href="#" class="footer-link">Hotels</a>
+                            <a href="#" class="footer-link">Dining</a>
+                            <a href="#" class="footer-link">Wellness</a>
+                        </div>
+                        <div class="col-6">
+                            <a href="#" class="footer-link">About Taj</a>
+                            <a href="#" class="footer-link">Holidays</a>
+                            <a href="#" class="footer-link">Site Map</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-5 text-md-end">
+                    <span class="footer-label">CUSTOMER SUPPORT</span>
+                    <a href="mailto:contacttaj@tajhotels.com" class="footer-link">contacttaj@tajhotels.com</a>
+                    <a href="mailto:website.feedback@tajhotels.com" class="footer-link">website.feedback@tajhotels.com</a>
+                </div>
+            </div>
+            <hr style="opacity:0.1">
+            <p class="text-center small opacity-50 mt-4">© 2024 The Indian Hotels Company Limited. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Change navbar background on scroll
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                document.querySelector('.navbar').classList.add('scrolled');
+            } else {
+                document.querySelector('.navbar').classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

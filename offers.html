@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers | Luxury Hotels</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --taj-gold: #AD8B3A;
+            --taj-dark: #45443F;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--taj-dark);
+        }
+
+        h1, h2, h3, .nav-link {
+            font-family: 'Cinzel', serif;
+            text-transform: uppercase;
+        }
+
+        /* SAME NAVBAR */
+        .navbar { 
+            background: linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(95,95,95,0) 100%);
+            padding: 1.35vw 3.22vw;
+            transition: background 0.3s;
+        }
+
+        .navbar.scrolled { background: var(--taj-dark); }
+
+        .nav-link {
+            color: #FFF !important;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+            margin: 0 10px;
+        }
+
+        .btn-book {
+            background: #FFF;
+            color: var(--taj-dark);
+            border-radius: 0;
+            padding: 10px 25px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            border: none;
+        }
+
+        /* Hero */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        /* Section */
+        .divider {
+            width: 40px;
+            height: 1px;
+            background: var(--taj-dark);
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+        }
+
+        /* Offer Cards */
+        .offer-card {
+            background: #fff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .offer-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img-wrap {
+            overflow: hidden;
+            height: 250px;
+        }
+
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .card-img-wrap:hover img {
+            transform: scale(1.05);
+        }
+
+        .btn-gold {
+            background: var(--taj-gold);
+            color: white;
+            border-radius: 0;
+            width: 100%;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--taj-dark);
+            color: white;
+            padding: 3rem 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid px-lg-5">
+        <a class="navbar-brand" href="index.html">
+            <img src="https://www.tajhotels.com/en-in/taj-favicon.svg" height="50">
+        </a>
+
+        <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#navContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                <li class="nav-item"><a class="nav-link" href="hotels.html">Hotels</a></li>
+                <li class="nav-item"><a class="nav-link" href="experiences.html">Experiences</a></li>
+                <li class="nav-item"><a class="nav-link active" href="offers.html">Offers</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center">
+                <a href="#" class="nav-link me-3" style="font-family:'Inter'">Login / Join</a>
+                <button class="btn btn-book">BOOK A STAY</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Exclusive Offers</h1>
+</div>
+
+<!-- Offers Section -->
+<section class="container py-5 mt-5">
+    <div class="mb-4">
+        <div class="divider"></div>
+        <h2 class="section-title d-inline">Special Deals</h2>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Offer 1 -->
+        <div class="col-md-4">
+            <div class="offer-card">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb2108b">
+                </div>
+                <div class="p-3">
+                    <h5>Stay Longer Save More</h5>
+                    <p class="text-muted">Enjoy exclusive discounts on extended stays.</p>
+                    <button class="btn btn-gold">View Offer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offer 2 -->
+        <div class="col-md-4">
+            <div class="offer-card">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb">
+                </div>
+                <div class="p-3">
+                    <h5>Romantic Getaway</h5>
+                    <p class="text-muted">Perfect packages for couples and honeymooners.</p>
+                    <button class="btn btn-gold">View Offer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offer 3 -->
+        <div class="col-md-4">
+            <div class="offer-card">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4">
+                </div>
+                <div class="p-3">
+                    <h5>Family Vacation</h5>
+                    <p class="text-muted">Fun-filled packages for the whole family.</p>
+                    <button class="btn btn-gold">View Offer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offer 4 -->
+        <div class="col-md-4">
+            <div class="offer-card">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1519821172141-b5d8f3fbc3b1">
+                </div>
+                <div class="p-3">
+                    <h5>Wedding Packages</h5>
+                    <p class="text-muted">Celebrate your big day in royal style.</p>
+                    <button class="btn btn-gold">View Offer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offer 5 -->
+        <div class="col-md-4">
+            <div class="offer-card">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+                </div>
+                <div class="p-3">
+                    <h5>Wellness Retreat</h5>
+                    <p class="text-muted">Relax and rejuvenate with spa packages.</p>
+                    <button class="btn btn-gold">View Offer</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offer 6 -->
+        <div class="col-md-4">
+            <div class="offer-card">
+                <div class="card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+                </div>
+                <div class="p-3">
+                    <h5>Dining Offers</h5>
+                    <p class="text-muted">Exclusive fine dining deals and experiences.</p>
+                    <button class="btn btn-gold">View Offer</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+    <p>© 2024 Luxury Hotels</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Scroll navbar effect
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 50) {
+            document.querySelector('.navbar').classList.add('scrolled');
+        } else {
+            document.querySelector('.navbar').classList.remove('scrolled');
+        }
+    });
+</script>
+
+</body>
+</html>
